@@ -3,7 +3,9 @@ This is the facenet github link
 https://github.com/davidsandberg/facenet
 please check it out....
 
-step 0 install python with all required dependencies 
+step 0
+
+ install python with all required dependencies 
 https://github.com/davidsandberg/facenet/blob/master/requirements.txt
 
 for linux machines installation of requirements easy..
